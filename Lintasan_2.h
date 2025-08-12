@@ -1,0 +1,16 @@
+linecount(4,fr,150,0);
+line(sr,80,-20);
+readcolor(150,1000);
+belok(180);
+linecm(150,12,0);
+line(fl,150,0);
+left(150,150,0);
+line(fl,150,0);
+line(sr,80,-20);
+readcolor(150,1000);
+belok(180);
+linecm(150,12,0);
+line(fl,150,0);
+left(150,150,0);
+linecm(150,20,0);
+linecount(2,fl,150,0);
